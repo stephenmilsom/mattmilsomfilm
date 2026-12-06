@@ -35,6 +35,8 @@
     .prose p { margin-bottom: 1rem; line-height: 1.75; color: #d4d4d8; }
     .prose em { color: #fafafa; font-style: italic; }
     .prose img { border-radius: 0.5rem; margin: 1.5rem 0; border: 1px solid #27272a; }
+    .letterboxd-prose p { margin-bottom: 0.85rem; line-height: 1.75; color: #d4d4d8; }
+    .letterboxd-prose p:first-child img { display: none; }
     .viewfinder-frame {
       position: relative;
     }
@@ -95,12 +97,15 @@
           <p class="text-zinc-300 text-base leading-relaxed">
             I am a 17-year-old student filmmaker and screenwriter preparing for undergraduate study in Film Production and Screenwriting. Working across short narrative films and original screenplays, I focus on visual pacing, genre subversion, and letting framing carry subtext before a single line is spoken.
           </p>
-          <div class="flex flex-wrap gap-4 pt-2">
+          <div class="flex flex-wrap gap-3 pt-2">
             <button onclick="switchTab('projects')" class="px-5 py-2.5 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold text-sm rounded transition-colors">
               Watch Latest Work &rarr;
             </button>
             <a href="#contact-section" class="px-5 py-2.5 bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 font-medium text-sm rounded transition-colors">
               Get in Touch
+            </a>
+            <a href="https://letterboxd.com/MatthewMilsom/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 bg-zinc-900/60 hover:bg-zinc-800 border border-zinc-800 text-zinc-300 hover:text-amber-400 font-medium text-sm rounded transition-colors">
+              Letterboxd &#8599;
             </a>
           </div>
         </div>
@@ -261,251 +266,4 @@
         <div class="absolute inset-0 bg-gradient-to-t from-[#09090b] via-[#09090b]/45 to-transparent"></div>
         <div class="absolute bottom-6 left-6 right-6">
           <p class="text-xs uppercase tracking-[0.22em] text-amber-500">Visual Grammar &amp; Film Criticism</p>
-          <h2 class="font-serif-display text-3xl sm:text-4xl text-zinc-100 mt-1">Cinematic Influences</h2>
-          <p class="text-sm text-zinc-300 mt-1 max-w-2xl">The directors, compositions, and structural risks that have shaped my passion for filmmaking.</p>
-        </div>
-      </div>
-
-      <!-- Director Essays -->
-      <div class="space-y-8">
-
-        <!-- 01: Akira Kurosawa -->
-        <article class="bg-zinc-900/40 border border-zinc-800 rounded-xl p-6 sm:p-10 space-y-6 hover:border-zinc-700/80 transition-colors">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5">
-            <div>
-              <span class="font-script text-xs uppercase tracking-[0.22em] text-amber-500">01 &bull; Composition &amp; Genre Deconstruction</span>
-              <h3 class="font-serif-display text-2xl sm:text-3xl text-zinc-100 mt-1">Akira Kurosawa</h3>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Ran</span>
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Seven Samurai</span>
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Rashomon</span>
-            </div>
-          </div>
-
-          <div class="space-y-4 text-sm sm:text-[15px] text-zinc-300 leading-relaxed">
-            <p>
-              I owe my passion for filmmaking entirely to Akira Kurosawa. In my view, he is the greatest director of all time—the king of composition, and a master and teacher to everyone through works like <em class="text-zinc-100">Seven Samurai</em> and <em class="text-zinc-100">Rashomon</em>. The first Kurosawa film I saw was <em class="text-zinc-100">Ran</em>, and I was instantly in awe. His use of colour and composition makes every shot appear like a painting, matched by towering performances—particularly from one of my favourite actors, Toshiro Mifune—and extraordinary writing that adapts <em class="text-zinc-100">King Lear</em> so seamlessly. After watching one, I watched two, then three, then four. <em class="text-zinc-100">Seven Samurai</em> was next.
-            </p>
-            <p>
-              Hailed as one of the greatest films ever made, it came with sky-high expectations—yet barely twenty minutes in, those expectations were massively exceeded. Having recently studied the works of Sergio Leone, the idea of deconstructing a genre was firmly in my head, and there is no better example than the recruitment scene in <em class="text-zinc-100">Seven Samurai</em>. Two clowns sit playing a board game, mocking the farmers cowering in the corner. After repeated insults toward the farmers, a samurai steps up to defend them, trying to assert his dominance and demonstrate the authority of his class. Instead, the two clowns call upon their larger friend; they simply say the word &ldquo;fight,&rdquo; and he leaps up ready. Rather than rising to the challenge, the mighty samurai stumbles away and cowers in the corner himself.
-            </p>
-            <p>
-              That scene is so powerful because just twenty minutes into the film, the myth of the samurai is shattered: they are not fearless, noble protectors, but often cowardly and self-interested. The film continues to interrogate that myth all the way to its final shot and closing line: <em class="text-amber-300/90">&ldquo;Again we are defeated. The farmers have won, not us.&rdquo;</em>
-            </p>
-          </div>
-        </article>
-
-        <!-- 02: Martin Scorsese -->
-        <article class="bg-zinc-900/40 border border-zinc-800 rounded-xl p-6 sm:p-10 space-y-6 hover:border-zinc-700/80 transition-colors">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5">
-            <div>
-              <span class="font-script text-xs uppercase tracking-[0.22em] text-amber-500">02 &bull; The Cinephile Auteur &amp; Character Study</span>
-              <h3 class="font-serif-display text-2xl sm:text-3xl text-zinc-100 mt-1">Martin Scorsese</h3>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Raging Bull</span>
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Taxi Driver</span>
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Goodfellas</span>
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Mean Streets</span>
-            </div>
-          </div>
-
-          <div class="space-y-4 text-sm sm:text-[15px] text-zinc-300 leading-relaxed">
-            <p>
-              Martin Scorsese is, in my opinion, the greatest American director ever—the very definition of the &lsquo;New Hollywood&rsquo; auteur. Having watched eleven of his films and loved almost all of them, my personal highlights remain <em class="text-zinc-100">Raging Bull</em>, <em class="text-zinc-100">Taxi Driver</em>, <em class="text-zinc-100">Goodfellas</em>, and <em class="text-zinc-100">Mean Streets</em>. For me, Scorsese&rsquo;s genius stems from how deeply he loves cinema. He is not simply a technician behind the camera, but a cinephile in the director&rsquo;s chair—and as a result, every project feels innovative, urgent, and alive. <em class="text-zinc-100">Raging Bull</em> is the prime example: shot entirely in black and white despite being made in the 1980s, yielding some of the most stunning cinematography ever put on film, particularly inside the boxing ring.
-            </p>
-            <p>
-              What captures my eye even more, however, is how he constructs character. <em class="text-zinc-100">Raging Bull</em> centres on Jake LaMotta, a deeply flawed and destructive man. While many Scorsese films follow criminals or morally compromised figures who still project charisma or charm, Jake is never made conventionally likeable—in fact, most audiences actively recoil from him. I see him as a troubled, self-sabotaging figure, yet also as a metaphor. Much like John Ford&rsquo;s <em class="text-zinc-100">The Searchers</em>, <em class="text-zinc-100">Raging Bull</em> functions as an unvarnished case study: we are shown a portrait of raw masculinity—its drive, but predominantly its capacity for destruction—and left to decipher it ourselves as a cautionary mirror.
-            </p>
-          </div>
-        </article>
-
-        <!-- 03: Paul Thomas Anderson -->
-        <article class="bg-zinc-900/40 border border-zinc-800 rounded-xl p-6 sm:p-10 space-y-6 hover:border-zinc-700/80 transition-colors">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5">
-            <div>
-              <span class="font-script text-xs uppercase tracking-[0.22em] text-amber-500">03 &bull; From Bravado to Restraint</span>
-              <h3 class="font-serif-display text-2xl sm:text-3xl text-zinc-100 mt-1">Paul Thomas Anderson</h3>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">There Will Be Blood</span>
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Boogie Nights</span>
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">One Battle After Another</span>
-            </div>
-          </div>
-
-          <div class="space-y-4 text-sm sm:text-[15px] text-zinc-300 leading-relaxed">
-            <p>
-              Paul Thomas Anderson is one of the most compelling directors working today; every time I watch one of his films, it shifts my sense of what cinema can be. What fascinates me most is how his style has evolved over time. In 1997 he released <em class="text-zinc-100">Boogie Nights</em>—a remarkable triumph made when he was just 26. Its opening tracking shot is dazzling and sets up the world effortlessly, yet watching it closely, there is a sense of a young filmmaker pushing every formal button at once to prove what he can do.
-            </p>
-            <p>
-              <em class="text-zinc-100">There Will Be Blood</em>—which I consider his magnum opus and the finest film of the 21st century—transforms that energy into total control. The first fifteen minutes are completely silent: we watch a solitary silver prospector break his leg, drag himself across harsh terrain, and begin his own oil shaft. Every frame is meticulous and calculated, leaving us with pure image and metaphor. That restraint is what makes Anderson so instructive as a filmmaker. In <em class="text-zinc-100">There Will Be Blood</em>, the need to overcompensate is gone; he trusts the frame completely—a signature confidence he has continued to refine right through to <em class="text-zinc-100">One Battle After Another</em>.
-            </p>
-          </div>
-        </article>
-
-        <!-- 04: Federico Fellini -->
-        <article class="bg-zinc-900/40 border border-zinc-800 rounded-xl p-6 sm:p-10 space-y-6 hover:border-zinc-700/80 transition-colors">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5">
-            <div>
-              <span class="font-script text-xs uppercase tracking-[0.22em] text-amber-500">04 &bull; Breaking Narrative Rules</span>
-              <h3 class="font-serif-display text-2xl sm:text-3xl text-zinc-100 mt-1">Federico Fellini</h3>
-            </div>
-            <div class="flex flex-wrap gap-2">
-              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">La Dolce Vita</span>
-            </div>
-          </div>
-
-          <div class="space-y-4 text-sm sm:text-[15px] text-zinc-300 leading-relaxed">
-            <p>
-              To say I have been influenced by Federico Fellini would be an understatement—even though I have so far only seen one of his films, <em class="text-zinc-100">La Dolce Vita</em>, there are very few movies I admire more. Immediately I was drawn to the cinematography: featuring some of the finest blocking and framing I had seen since Kurosawa, its stark black-and-white imagery has stayed with me ever since my first viewing.
-            </p>
-            <p>
-              Equally radical is the screenwriting. Structured around seven loose vignettes drifting through the &lsquo;sweet life&rsquo; of Rome, the film never actually feels sweet—instead, it leaves the viewer deliberately cold and detached. There are few comforting close-ups, minimal traditional character development, and a three-hour runtime that stretches out like a lifetime. By breaking conventional narrative rules—such as neat binary oppositions and tidy character arcs—Fellini forces us to ask what we are meant to hold onto. The answer is emptiness: a damning critique of a shallow, spectacle-obsessed society, delivered through a bombastic, dreamlike visual style that culminates in one of my favourite closing shots in cinema history.
-            </p>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- ==================== FIELD NOTES / BLOG TAB ==================== -->
-    <section id="tab-notes" class="hidden space-y-10">
-      <div class="border-b border-zinc-800 pb-4">
-        <p class="text-xs uppercase tracking-[0.22em] text-amber-500">Production Journal</p>
-        <h2 class="font-serif-display text-3xl text-zinc-100 mt-1">Field Notes</h2>
-        <p class="text-sm text-zinc-400 mt-1">Set logs, scene breakdowns, and notes on craft.</p>
-      </div>
-      <div id="notes-container" class="space-y-8">
-        <p class="text-sm text-zinc-500">Loading field notes...</p>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
-    &copy; 2026 Matthew Milsom. All rights reserved.
-  </footer>
-
-  <script>
-    function switchTab(tabId) {
-      ['home', 'projects', 'influences', 'notes'].forEach(id => {
-        document.getElementById('tab-' + id).classList.add('hidden');
-        document.getElementById('nav-' + id).classList.remove('active');
-      });
-      document.getElementById('tab-' + tabId).classList.remove('hidden');
-      document.getElementById('nav-' + tabId).classList.add('active');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    // Contact Form Submission via Web3Forms
-    const contactForm = document.getElementById('contact-form');
-    const formStatus = document.getElementById('form-status');
-    const contactSubmit = document.getElementById('contact-submit');
-
-    if (contactForm) {
-      contactForm.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        contactSubmit.disabled = true;
-        contactSubmit.textContent = 'Sending...';
-        formStatus.textContent = '';
-
-        const formData = new FormData(contactForm);
-        const object = Object.fromEntries(formData);
-        const json = JSON.stringify(object);
-
-        try {
-          const response = await fetch('https://api.web3forms.com/submit', {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              'Accept': 'application/json'
-            },
-            body: json
-          });
-          const result = await response.json();
-          if (response.status === 200) {
-            formStatus.className = 'text-xs text-emerald-400';
-            formStatus.textContent = 'Message sent — thank you!';
-            contactForm.reset();
-          } else {
-            formStatus.className = 'text-xs text-rose-400';
-            formStatus.textContent = result.message || 'Something went wrong. Please try again.';
-          }
-        } catch (error) {
-          formStatus.className = 'text-xs text-rose-400';
-          formStatus.textContent = 'Network error. Please check your connection and try again.';
-        } finally {
-          contactSubmit.disabled = false;
-          contactSubmit.textContent = 'Send Message';
-        }
-      });
-    }
-
-    async function loadContent() {
-      // Load Projects (cache-busted so Pages CMS edits appear immediately)
-      try {
-        const projRes = await fetch('/data/projects.json?v=' + Date.now());
-        const projData = await projRes.json();
-        const projContainer = document.getElementById('projects-container');
-        projContainer.innerHTML = projData.items.map(item => `
-          <article class="bg-zinc-900/40 border border-zinc-800 p-6 sm:p-8 rounded-xl space-y-5">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-              <div>
-                <span class="text-xs uppercase tracking-widest text-amber-500">${item.type}</span>
-                <h3 class="font-serif-display text-2xl text-zinc-100 mt-1">${item.title}</h3>
-              </div>
-              <span class="text-xs font-mono text-zinc-500">${item.year}</span>
-            </div>
-            <p class="text-sm text-zinc-300 leading-relaxed">${item.logline}</p>
-            ${item.videoUrl ? `
-              <div class="aspect-video w-full rounded-lg overflow-hidden border border-zinc-800 bg-black shadow-lg">
-                <iframe src="${item.videoUrl}" class="w-full h-full" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-              </div>
-            ` : ''}
-            ${item.scriptExcerpt ? `
-              <div class="bg-[#121214] border border-zinc-800/90 p-6 rounded-lg overflow-x-auto">
-                <pre class="font-script text-xs sm:text-sm text-zinc-300 whitespace-pre-wrap leading-relaxed">${item.scriptExcerpt}</pre>
-              </div>
-            ` : ''}
-            ${item.pdfFile ? `
-              <div>
-                <a href="${item.pdfFile}" target="_blank" class="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-medium bg-zinc-800 hover:bg-amber-500 hover:text-zinc-950 text-zinc-100 px-4 py-2.5 rounded transition-colors">
-                  Download Script PDF &rarr;
-                </a>
-              </div>
-            ` : ''}
-          </article>
-        `).join('');
-      } catch (e) {
-        console.error('Error loading projects:', e);
-      }
-
-      // Load Field Notes
-      try {
-        const notesRes = await fetch('/data/field-notes.json?v=' + Date.now());
-        const notesData = await notesRes.json();
-        const notesContainer = document.getElementById('notes-container');
-        notesContainer.innerHTML = notesData.posts.map(post => `
-          <article class="border-b border-zinc-800/80 pb-8 space-y-3">
-            <div class="flex items-center gap-3 text-xs text-zinc-500">
-              <span class="uppercase tracking-widest text-amber-500">${post.category || 'Field Note'}</span>
-              <span>&bull;</span>
-              <time>${post.date}</time>
-            </div>
-            <h3 class="font-serif-display text-2xl text-zinc-100">${post.title}</h3>
-            <p class="text-sm text-zinc-400 italic">${post.summary}</p>
-            <div class="prose text-sm pt-2">${post.body}</div>
-          </article>
-        `).join('');
-      } catch (e) {
-        console.error('Error loading field notes:', e);
-      }
-    }
-
-    loadContent();
-  </script>
-</body>
-</html>
+          <h2 class="font-serif-display text-3xl sm
