@@ -558,8 +558,7 @@
       }
 
       try {
-        var lbRssUrl = encodeURIComponent('https://letterboxd.com/matthewmilsom/rss/?v=' + Date.now());
-        var lbRes = await fetch('https://api.allorigins.win/raw?url=' + lbRssUrl);
+        var lbRes = await fetch('/api/letterboxd?v=' + Date.now());
         var xmlText = await lbRes.text();
         var parser = new DOMParser();
         var xmlDoc = parser.parseFromString(xmlText, 'text/xml');
