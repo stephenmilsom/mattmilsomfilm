@@ -30,6 +30,9 @@ content:
             label: Short Excerpt
             type: text
             required: true
+          - name: summary
+            label: Short Summary
+            type: string
           - name: body
             label: Full Note
             type: rich-text
