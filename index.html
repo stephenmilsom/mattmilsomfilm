@@ -77,6 +77,25 @@
     </div>
   </header>
 
+  <!-- Isolated Navigation Script -->
+  <script>
+    function switchTab(tabId) {
+      var tabs = ['home', 'projects', 'influences', 'notes'];
+      for (var i = 0; i < tabs.length; i++) {
+        var id = tabs[i];
+        var section = document.getElementById('tab-' + id);
+        var navBtn = document.getElementById('nav-' + id);
+        if (section) section.classList.add('hidden');
+        if (navBtn) navBtn.classList.remove('active');
+      }
+      var activeSection = document.getElementById('tab-' + tabId);
+      var activeNav = document.getElementById('nav-' + tabId);
+      if (activeSection) activeSection.classList.remove('hidden');
+      if (activeNav) activeNav.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+
   <!-- Main Content -->
   <main class="flex-grow max-w-5xl w-full mx-auto px-6 py-12">
 
@@ -276,4 +295,363 @@
 
         <!-- 01: Akira Kurosawa -->
         <article class="bg-zinc-900/40 border border-zinc-800 rounded-xl p-6 sm:p-10 space-y-6 hover:border-zinc-700/80 transition-colors">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5">
+            <div>
+              <span class="font-script text-xs uppercase tracking-[0.22em] text-amber-500">01 &bull; Composition &amp; Genre Deconstruction</span>
+              <h3 class="font-serif-display text-2xl sm:text-3xl text-zinc-100 mt-1">Akira Kurosawa</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Ran</span>
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Seven Samurai</span>
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Rashomon</span>
+            </div>
+          </div>
+
+          <div class="space-y-4 text-sm sm:text-[15px] text-zinc-300 leading-relaxed">
+            <p>
+              I owe my passion for filmmaking entirely to Akira Kurosawa. In my view, he is the greatest director of all time—the king of composition, and a master and teacher to everyone through works like <em class="text-zinc-100">Seven Samurai</em> and <em class="text-zinc-100">Rashomon</em>. The first Kurosawa film I saw was <em class="text-zinc-100">Ran</em>, and I was instantly in awe. His use of colour and composition makes every shot appear like a painting, matched by towering performances—particularly from one of my favourite actors, Toshiro Mifune—and extraordinary writing that adapts <em class="text-zinc-100">King Lear</em> so seamlessly. After watching one, I watched two, then three, then four. <em class="text-zinc-100">Seven Samurai</em> was next.
+            </p>
+            <p>
+              Hailed as one of the greatest films ever made, it came with sky-high expectations—yet barely twenty minutes in, those expectations were massively exceeded. Having recently studied the works of Sergio Leone, the idea of deconstructing a genre was firmly in my head, and there is no better example than the recruitment scene in <em class="text-zinc-100">Seven Samurai</em>. Two clowns sit playing a board game, mocking the farmers cowering in the corner. After repeated insults toward the farmers, a samurai steps up to defend them, trying to assert his dominance and demonstrate the authority of his class. Instead, the two clowns call upon their larger friend; they simply say the word &ldquo;fight,&rdquo; and he leaps up ready. Rather than rising to the challenge, the mighty samurai stumbles away and cowers in the corner himself.
+            </p>
+            <p>
+              That scene is so powerful because just twenty minutes into the film, the myth of the samurai is shattered: they are not fearless, noble protectors, but often cowardly and self-interested. The film continues to interrogate that myth all the way to its final shot and closing line: <em class="text-amber-300/90">&ldquo;Again we are defeated. The farmers have won, not us.&rdquo;</em>
+            </p>
+          </div>
+        </article>
+
+        <!-- 02: Martin Scorsese -->
+        <article class="bg-zinc-900/40 border border-zinc-800 rounded-xl p-6 sm:p-10 space-y-6 hover:border-zinc-700/80 transition-colors">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5">
+            <div>
+              <span class="font-script text-xs uppercase tracking-[0.22em] text-amber-500">02 &bull; The Cinephile Auteur &amp; Character Study</span>
+              <h3 class="font-serif-display text-2xl sm:text-3xl text-zinc-100 mt-1">Martin Scorsese</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Raging Bull</span>
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Taxi Driver</span>
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Goodfellas</span>
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Mean Streets</span>
+            </div>
+          </div>
+
+          <div class="space-y-4 text-sm sm:text-[15px] text-zinc-300 leading-relaxed">
+            <p>
+              Martin Scorsese is, in my opinion, the greatest American director ever—the very definition of the &lsquo;New Hollywood&rsquo; auteur. Having watched eleven of his films and loved almost all of them, my personal highlights remain <em class="text-zinc-100">Raging Bull</em>, <em class="text-zinc-100">Taxi Driver</em>, <em class="text-zinc-100">Goodfellas</em>, and <em class="text-zinc-100">Mean Streets</em>. For me, Scorsese&rsquo;s genius stems from how deeply he loves cinema. He is not simply a technician behind the camera, but a cinephile in the director&rsquo;s chair—and as a result, every project feels innovative, urgent, and alive. <em class="text-zinc-100">Raging Bull</em> is the prime example: shot entirely in black and white despite being made in the 1980s, yielding some of the most stunning cinematography ever put on film, particularly inside the boxing ring.
+            </p>
+            <p>
+              What captures my eye even more, however, is how he constructs character. <em class="text-zinc-100">Raging Bull</em> centres on Jake LaMotta, a deeply flawed and destructive man. While many Scorsese films follow criminals or morally compromised figures who still project charisma or charm, Jake is never made conventionally likeable—in fact, most audiences actively recoil from him. I see him as a troubled, self-sabotaging figure, yet also as a metaphor. Much like John Ford&rsquo;s <em class="text-zinc-100">The Searchers</em>, <em class="text-zinc-100">Raging Bull</em> functions as an unvarnished case study: we are shown a portrait of raw masculinity—its drive, but predominantly its capacity for destruction—and left to decipher it ourselves as a cautionary mirror.
+            </p>
+          </div>
+        </article>
+
+        <!-- 03: Paul Thomas Anderson -->
+        <article class="bg-zinc-900/40 border border-zinc-800 rounded-xl p-6 sm:p-10 space-y-6 hover:border-zinc-700/80 transition-colors">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5">
+            <div>
+              <span class="font-script text-xs uppercase tracking-[0.22em] text-amber-500">03 &bull; From Bravado to Restraint</span>
+              <h3 class="font-serif-display text-2xl sm:text-3xl text-zinc-100 mt-1">Paul Thomas Anderson</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">There Will Be Blood</span>
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">Boogie Nights</span>
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">One Battle After Another</span>
+            </div>
+          </div>
+
+          <div class="space-y-4 text-sm sm:text-[15px] text-zinc-300 leading-relaxed">
+            <p>
+              Paul Thomas Anderson is one of the most compelling directors working today; every time I watch one of his films, it shifts my sense of what cinema can be. What fascinates me most is how his style has evolved over time. In 1997 he released <em class="text-zinc-100">Boogie Nights</em>—a remarkable triumph made when he was just 26. Its opening tracking shot is dazzling and sets up the world effortlessly, yet watching it closely, there is a sense of a young filmmaker pushing every formal button at once to prove what he can do.
+            </p>
+            <p>
+              <em class="text-zinc-100">There Will Be Blood</em>—which I consider his magnum opus and the finest film of the 21st century—transforms that energy into total control. The first fifteen minutes are completely silent: we watch a solitary silver prospector break his leg, drag himself across harsh terrain, and begin his own oil shaft. Every frame is meticulous and calculated, leaving us with pure image and metaphor. That restraint is what makes Anderson so instructive as a filmmaker. In <em class="text-zinc-100">There Will Be Blood</em>, the need to overcompensate is gone; he trusts the frame completely—a signature confidence he has continued to refine right through to <em class="text-zinc-100">One Battle After Another</em>.
+            </p>
+          </div>
+        </article>
+
+        <!-- 04: Federico Fellini -->
+        <article class="bg-zinc-900/40 border border-zinc-800 rounded-xl p-6 sm:p-10 space-y-6 hover:border-zinc-700/80 transition-colors">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-800/80 pb-5">
+            <div>
+              <span class="font-script text-xs uppercase tracking-[0.22em] text-amber-500">04 &bull; Breaking Narrative Rules</span>
+              <h3 class="font-serif-display text-2xl sm:text-3xl text-zinc-100 mt-1">Federico Fellini</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-[11px] font-script px-2.5 py-1 rounded bg-zinc-950 border border-zinc-800 text-zinc-300">La Dolce Vita</span>
+            </div>
+          </div>
+
+          <div class="space-y-4 text-sm sm:text-[15px] text-zinc-300 leading-relaxed">
+            <p>
+              To say I have been influenced by Federico Fellini would be an understatement—even though I have so far only seen one of his films, <em class="text-zinc-100">La Dolce Vita</em>, there are very few movies I admire more. Immediately I was drawn to the cinematography: featuring some of the finest blocking and framing I had seen since Kurosawa, its stark black-and-white imagery has stayed with me ever since my first viewing.
+            </p>
+            <p>
+              Equally radical is the screenwriting. Structured around seven loose vignettes drifting through the &lsquo;sweet life&rsquo; of Rome, the film never actually feels sweet—instead, it leaves the viewer deliberately cold and detached. There are few comforting close-ups, minimal traditional character development, and a three-hour runtime that stretches out like a lifetime. By breaking conventional narrative rules—such as neat binary oppositions and tidy character arcs—Fellini forces us to ask what we are meant to hold onto. The answer is emptiness: a damning critique of a shallow, spectacle-obsessed society, delivered through a bombastic, dreamlike visual style that culminates in one of my favourite closing shots in cinema history.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==================== FIELD NOTES / BLOG TAB ==================== -->
+    <section id="tab-notes" class="hidden space-y-10">
+      <div class="border-b border-zinc-800 pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <p class="text-xs uppercase tracking-[0.22em] text-amber-500">Production Journal &amp; Film Criticism</p>
+          <h2 class="font-serif-display text-3xl text-zinc-100 mt-1">Field Notes</h2>
+          <p class="text-sm text-zinc-400 mt-1">Set logs, scene breakdowns, and selected reviews synced from Letterboxd.</p>
+        </div>
+        <a href="https://letterboxd.com/MatthewMilsom/" target="_blank" rel="noopener noreferrer" class="text-xs font-script uppercase tracking-wider text-zinc-400 hover:text-amber-400 transition-colors">
+          Full Diary on Letterboxd &#8599;
+        </a>
+      </div>
+      <div id="notes-container" class="space-y-8">
+        <p class="text-sm text-zinc-500">Loading field notes and Letterboxd reviews...</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500">
+    &copy; 2026 Matthew Milsom. All rights reserved.
+  </footer>
+
+  <!-- Content & Letterboxd Loader -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var contactForm = document.getElementById('contact-form');
+      var formStatus = document.getElementById('form-status');
+      var contactSubmit = document.getElementById('contact-submit');
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', async function (e) {
+          e.preventDefault();
+          contactSubmit.disabled = true;
+          contactSubmit.textContent = 'Sending...';
+          formStatus.textContent = '';
+
+          var formData = new FormData(contactForm);
+          var object = Object.fromEntries(formData);
+          var json = JSON.stringify(object);
+
+          try {
+            var response = await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+              },
+              body: json
+            });
+            var result = await response.json();
+            if (response.status === 200) {
+              formStatus.className = 'text-xs text-emerald-400';
+              formStatus.textContent = 'Message sent — thank you!';
+              contactForm.reset();
+            } else {
+              formStatus.className = 'text-xs text-rose-400';
+              formStatus.textContent = result.message || 'Something went wrong. Please try again.';
+            }
+          } catch (error) {
+            formStatus.className = 'text-xs text-rose-400';
+            formStatus.textContent = 'Network error. Please check your connection and try again.';
+          } finally {
+            contactSubmit.disabled = false;
+            contactSubmit.textContent = 'Send Message';
+          }
+        });
+      }
+
+      loadContent();
+    });
+
+    function parseLetterboxdTitle(rawTitle) {
+      var ratingSplit = rawTitle.split(' - ');
+      var titleAndYear = ratingSplit[0] || rawTitle;
+      var rating = ratingSplit[1] ? ratingSplit[1].trim() : '';
+      return { title: titleAndYear.trim(), rating: rating };
+    }
+
+    function extractPosterFromHtml(htmlString) {
+      if (!htmlString) return '';
+      var tempDiv = document.createElement('div');
+      tempDiv.innerHTML = htmlString;
+      var img = tempDiv.querySelector('img');
+      return img ? img.getAttribute('src') : '';
+    }
+
+    function formatDisplayDate(dateStr) {
+      var parsed = new Date(dateStr);
+      if (isNaN(parsed.getTime())) return dateStr;
+      return parsed.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+
+    async function loadContent() {
+      // 1. Load Projects
+      try {
+        var projRes = await fetch('/data/projects.json?v=' + Date.now());
+        var projData = await projRes.json();
+        var projContainer = document.getElementById('projects-container');
+        projContainer.innerHTML = projData.items.map(function (item) {
+          return (
+            '<article class="bg-zinc-900/40 border border-zinc-800 p-6 sm:p-8 rounded-xl space-y-5">' +
+              '<div class="flex flex-wrap items-baseline justify-between gap-2">' +
+                '<div>' +
+                  '<span class="text-xs uppercase tracking-widest text-amber-500">' + item.type + '</span>' +
+                  '<h3 class="font-serif-display text-2xl text-zinc-100 mt-1">' + item.title + '</h3>' +
+                '</div>' +
+                '<span class="text-xs font-mono text-zinc-500">' + item.year + '</span>' +
+              '</div>' +
+              '<p class="text-sm text-zinc-300 leading-relaxed">' + item.logline + '</p>' +
+              (item.videoUrl ? (
+                '<div class="aspect-video w-full rounded-lg overflow-hidden border border-zinc-800 bg-black shadow-lg">' +
+                  '<iframe src="' + item.videoUrl + '" class="w-full h-full" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>' +
+                '</div>'
+              ) : '') +
+              (item.scriptExcerpt ? (
+                '<div class="bg-[#121214] border border-zinc-800/90 p-6 rounded-lg overflow-x-auto">' +
+                  '<pre class="font-script text-xs sm:text-sm text-zinc-300 whitespace-pre-wrap leading-relaxed">' + item.scriptExcerpt + '</pre>' +
+                '</div>'
+              ) : '') +
+              (item.pdfFile ? (
+                '<div>' +
+                  '<a href="' + item.pdfFile + '" target="_blank" class="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-medium bg-zinc-800 hover:bg-amber-500 hover:text-zinc-950 text-zinc-100 px-4 py-2.5 rounded transition-colors">' +
+                    'Download Script PDF &rarr;' +
+                  '</a>' +
+                '</div>'
+              ) : '') +
+            '</article>'
+          );
+        }).join('');
+      } catch (e) {
+        console.error('Error loading projects:', e);
+      }
+
+      // 2. Load & Merge Field Notes + Letterboxd Tagged Reviews
+      var notesContainer = document.getElementById('notes-container');
+      var combinedEntries = [];
+
+      try {
+        var notesRes = await fetch('/data/field-notes.json?v=' + Date.now());
+        var notesData = await notesRes.json();
+        if (notesData && Array.isArray(notesData.posts)) {
+          notesData.posts.forEach(function (post) {
+            combinedEntries.push({
+              source: 'blog',
+              timestamp: new Date(post.date).getTime() || 0,
+              displayDate: formatDisplayDate(post.date),
+              category: post.category || 'Field Note',
+              title: post.title,
+              summary: post.summary || '',
+              body: post.body || '',
+              rating: '',
+              poster: '',
+              link: ''
+            });
+          });
+        }
+      } catch (e) {
+        console.error('Error loading field notes:', e);
+      }
+
+      try {
+        var lbRssUrl = encodeURIComponent('https://letterboxd.com/matthewmilsom/rss/?v=' + Date.now());
+        var lbRes = await fetch('https://api.allorigins.win/raw?url=' + lbRssUrl);
+        var xmlText = await lbRes.text();
+        var parser = new DOMParser();
+        var xmlDoc = parser.parseFromString(xmlText, 'text/xml');
+        var items = xmlDoc.querySelectorAll('item');
+
+        items.forEach(function (item) {
+          var rawTitle = item.querySelector('title') ? item.querySelector('title').textContent : '';
+          var link = item.querySelector('link') ? item.querySelector('link').textContent : 'https://letterboxd.com/MatthewMilsom/';
+          var pubDate = item.querySelector('pubDate') ? item.querySelector('pubDate').textContent : '';
+          var desc = item.querySelector('description') ? item.querySelector('description').textContent : '';
+
+          var categories = Array.from(item.querySelectorAll('category')).map(function (c) {
+            return c.textContent.trim().toLowerCase();
+          });
+          var hasPortfolioTag = categories.indexOf('portfolio') !== -1 || desc.toLowerCase().indexOf('#portfolio') !== -1;
+
+          if (!hasPortfolioTag) return;
+
+          var cleanDesc = desc.replace(/#portfolio/gi, '');
+          var parsed = parseLetterboxdTitle(rawTitle);
+          var posterUrl = extractPosterFromHtml(cleanDesc);
+
+          combinedEntries.push({
+            source: 'letterboxd',
+            timestamp: new Date(pubDate).getTime() || 0,
+            displayDate: formatDisplayDate(pubDate),
+            category: 'Letterboxd Review',
+            title: parsed.title,
+            summary: '',
+            body: cleanDesc,
+            rating: parsed.rating,
+            poster: posterUrl,
+            link: link
+          });
+        });
+      } catch (e) {
+        console.error('Error loading Letterboxd feed:', e);
+      }
+
+      combinedEntries.sort(function (a, b) { return b.timestamp - a.timestamp; });
+
+      if (combinedEntries.length === 0) {
+        notesContainer.innerHTML = '<p class="text-sm text-zinc-500">No field notes or tagged Letterboxd reviews published yet.</p>';
+        return;
+      }
+
+      notesContainer.innerHTML = combinedEntries.map(function (entry) {
+        if (entry.source === 'letterboxd') {
+          return (
+            '<article class="bg-zinc-900/35 border border-zinc-800/90 rounded-xl p-6 sm:p-8 flex flex-col sm:flex-row gap-6 items-start hover:border-zinc-700/80 transition-colors">' +
+              (entry.poster ? (
+                '<a href="' + entry.link + '" target="_blank" rel="noopener noreferrer" class="shrink-0 w-28 sm:w-32 rounded-lg overflow-hidden border border-zinc-800 bg-zinc-950 shadow-lg">' +
+                  '<img src="' + entry.poster + '" alt="' + entry.title + ' poster" class="w-full h-auto object-cover" />' +
+                '</a>'
+              ) : '') +
+              '<div class="flex-grow space-y-3">' +
+                '<div class="flex flex-wrap items-center gap-2.5 text-xs text-zinc-500">' +
+                  '<span class="px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/25 uppercase tracking-widest text-amber-400 font-medium">' + entry.category + '</span>' +
+                  '<span>&bull;</span>' +
+                  '<time>' + entry.displayDate + '</time>' +
+                  (entry.rating ? (
+                    '<span>&bull;</span>' +
+                    '<span class="text-amber-400 tracking-wider text-sm">' + entry.rating + '</span>'
+                  ) : '') +
+                '</div>' +
+                '<h3 class="font-serif-display text-2xl text-zinc-100">' +
+                  '<a href="' + entry.link + '" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">' + entry.title + '</a>' +
+                '</h3>' +
+                '<div class="letterboxd-prose text-sm">' + entry.body + '</div>' +
+                '<div class="pt-1">' +
+                  '<a href="' + entry.link + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-script uppercase tracking-wider text-zinc-400 hover:text-amber-400 transition-colors">' +
+                    'Read on Letterboxd &#8599;' +
+                  '</a>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        }
+
+        return (
+          '<article class="border-b border-zinc-800/80 pb-8 space-y-3">' +
+            '<div class="flex items-center gap-3 text-xs text-zinc-500">' +
+              '<span class="uppercase tracking-widest text-amber-500">' + entry.category + '</span>' +
+              '<span>&bull;</span>' +
+              '<time>' + entry.displayDate + '</time>' +
+            '</div>' +
+            '<h3 class="font-serif-display text-2xl text-zinc-100">' + entry.title + '</h3>' +
+            (entry.summary ? '<p class="text-sm text-zinc-400 italic">' + entry.summary + '</p>' : '') +
+            '<div class="prose text-sm pt-2">' + entry.body + '</div>' +
+          </article>'
+        );
+      }).join('');
+    }
+  </script>
+</body>
+</html>
