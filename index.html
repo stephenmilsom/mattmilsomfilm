@@ -112,10 +112,10 @@
             <span>Kent, UK</span>
           </div>
           <h2 class="font-serif-display text-4xl sm:text-5xl text-zinc-100 leading-[1.15]">
-            Cinematograhpy, Film Criticism, and Screenwriting.
+            Visual storytelling driven by tension, atmosphere, and spare dialogue.
           </h2>
           <p class="text-zinc-300 text-base leading-relaxed">
-            I am a 17-year-old student filmmaker and screenwriter preparing for undergraduate study in Film Production and Screenwriting. Working across short narrative films and original screenplays, I focus on visual pacing, genre subversion, and letting framing carry subtext.
+            I am a 17-year-old student filmmaker and screenwriter preparing for undergraduate study in Film Production and Screenwriting. Working across short narrative films and original screenplays, I focus on visual pacing, genre subversion, and letting framing carry subtext before a single line is spoken.
           </p>
           <div class="flex flex-wrap gap-3 pt-2">
             <button type="button" onclick="switchTab('projects')" class="px-5 py-2.5 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold text-sm rounded transition-colors">
@@ -165,7 +165,7 @@
             <div class="bg-zinc-950/70 border border-zinc-800/80 p-4 rounded-lg">
               <h4 class="text-xs font-semibold uppercase tracking-wider text-amber-400">Directing &amp; Camera</h4>
               <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">
-                Shot listing, motivated camera movement, natural &amp; low-key lighting, and location sound capture.
+                Shot listing, motivated camera blocking, natural &amp; low-key lighting, and location sound capture.
               </p>
             </div>
             <div class="bg-zinc-950/70 border border-zinc-800/80 p-4 rounded-lg">
@@ -547,6 +547,7 @@
               title: post.title,
               summary: post.summary || '',
               coverImage: post.coverImage || '',
+              coverPosition: post.coverPosition || 'center',
               body: post.body || '',
               rating: '',
               poster: '',
@@ -589,6 +590,8 @@
             category: 'Letterboxd Review',
             title: parsed.title,
             summary: '',
+            coverImage: '',
+            coverPosition: 'center',
             body: cleanDesc,
             rating: parsed.rating,
             poster: posterUrl,
@@ -640,7 +643,7 @@
         }
 
         return (
-          '<article class="border-b border-zinc-800/80 pb-8 space-y-3">' +
+          '<article class="border-b border-zinc-800/80 pb-8 space-y-4">' +
             '<div class="flex items-center gap-3 text-xs text-zinc-500">' +
               '<span class="uppercase tracking-widest text-amber-500">' + entry.category + '</span>' +
               '<span>&bull;</span>' +
@@ -649,10 +652,10 @@
             '<h3 class="font-serif-display text-2xl text-zinc-100">' + entry.title + '</h3>' +
             (entry.summary ? '<p class="text-sm text-zinc-400 italic">' + entry.summary + '</p>' : '') +
             (entry.coverImage ? (
-           '<div class="rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950 my-2">' +
-             '<img src="' + entry.coverImage + '" alt="' + entry.title + '" class="w-full max-h-[28rem] object-cover" />' +
-           '</div>'
-         ) : '') +
+              '<div class="rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950 my-2">' +
+                '<img src="' + entry.coverImage + '" alt="' + entry.title + '" style="object-position: ' + entry.coverPosition + ';" class="w-full max-h-[28rem] object-cover" />' +
+              '</div>'
+            ) : '') +
             '<div class="prose text-sm pt-2">' + entry.body + '</div>' + '</article>'
         );
       }).join('');

@@ -3,6 +3,44 @@ media:
   output: /media
 
 content:
+  - name: projects
+    label: My Projects
+    type: file
+    path: data/projects.json
+    fields:
+      - name: items
+        label: Projects & Scripts
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: type
+            label: Type (e.g. Short Film, Original Screenplay)
+            type: string
+            required: true
+          - name: year
+            label: Year
+            type: string
+            required: true
+          - name: logline
+            label: Logline / Synopsis
+            type: text
+            required: true
+          - name: videoUrl
+            label: Vimeo Embed URL (optional)
+            type: string
+          - name: scriptExcerpt
+            label: Script Excerpt (optional)
+            type: text
+          - name: pdfFile
+            label: Full Script PDF (optional)
+            type: file
+            options:
+              extensions: [pdf]
+
   - name: fieldNotes
     label: Field Notes (Blog)
     type: file
@@ -28,13 +66,23 @@ content:
           - name: excerpt
             label: Short Excerpt
             type: text
-            required: true
           - name: summary
             label: Short Summary
             type: string
           - name: coverImage
             label: Featured Banner Photo (optional)
             type: image
+          - name: coverPosition
+            label: Banner Focal Point (where to focus the crop)
+            type: select
+            default: center
+            options:
+              values:
+                - { value: "center", label: "Center (Default)" }
+                - { value: "top", label: "Top (Show top of photo)" }
+                - { value: "50% 20%", label: "Upper Third" }
+                - { value: "50% 80%", label: "Lower Third" }
+                - { value: "bottom", label: "Bottom" }
           - name: body
             label: Full Note
             type: rich-text
